@@ -17,18 +17,18 @@ layers:
   - F
   - G
   - '&scroll_invert'
-  - DEL
+  - TAB
   - H
   - J
   - K
   - L
   - {t: ;, h: SCROLL}
-  - Z
+  - {t: Z, h: LSHIFT}
   - X
   - C
   - V
   - B
-  - TAB
+  - DEL
   - BACKSPACE
   - N
   - M
@@ -314,6 +314,7 @@ combos:
   l: [default]
 - p: [10, 11, 37]
   k: CAPSLOCK
+  l: [default]
 - p: [7, 8]
   k: '-'
   l: [default]
