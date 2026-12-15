@@ -1,0 +1,5 @@
+description: Reverses wheel events while scroll inversion is toggled on
+
+compatible: "zmk,input-processor-scroll-invert"
+
+include: ip_zero_param.yaml

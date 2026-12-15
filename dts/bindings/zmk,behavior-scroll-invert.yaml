@@ -1,0 +1,5 @@
+description: Toggles the trackball scroll direction until toggled again
+
+compatible: "zmk,behavior-scroll-invert"
+
+include: zero_param.yaml
